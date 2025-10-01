@@ -1,1 +1,1 @@
-Welcome to the IRNTU-Dashboard_django_backend-main wiki!
+Последнее обновление: 01-10-2025
